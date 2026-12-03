@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "notes": "Güncelleme bildirimi artık hemen geliyor: uygulama her açıldığında ve arka plandan dönüldüğünde yeni sürüme bakar, her gece de bir kez denetler. Ayrıca 1.2.0'ın bütün yenilikleri (spor rank sistemi, kendi programların, takvim, kaydırıp set silme, dinlenme çarkı, NoFap başlangıç düzeltme).",
-  "apk": "apk/herbokolog-1.2.1.apk",
-  "size": 2241363,
-  "sha256": "d0485c5860022b7500b3ec044c71c5d62164f0afb84fbd767a4f0621dcbf7820"
+  "version": "1.3.0",
+  "notes": "Spor: dinlenme bitince sesli bildirim (uygulama açık ya da kapalı), seti bitirince kısa ses, ilk girişte boy/kilo/haftalık hedef soruları, 🔥 haftalık spor serisi, her setin kilosu ve tekrarı programa yazılabilir, 48 yeni salon hareketi (fly makinesi, kablo, Smith, leg press...). Senin Push/Pull/Legs/Full Body programın kilolarıyla birlikte hazır.",
+  "apk": "apk/herbokolog-1.3.0.apk",
+  "size": 2365047,
+  "sha256": "389c04b0f8c87afd479a14cf9d3ea7bd7c2392c30c468bdd6c1cf730ec5d9e88"
 }
