@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
-  "notes": "Yeni: Belge Tarayıcı (kağıdı tara, kenarları düzelt, gölgeyi sil, çok sayfayı tek PDF yap, yazısını oku; tarayıcı inemezse resimlerden PDF). Ana ekran widget'ları: Oruç (canlı süre, hedef, kalan süre, widget'tan başlat/bitir) ve NoFap (gün, canlı saat, sonraki hedef, rekor).",
-  "apk": "apk/herbokolog-1.6.0.apk",
-  "size": 12409230,
-  "sha256": "a96895d6b7c56450d05f0004c8a9b4fbd6edd6edbe1a6c2bdfbd96b830debd7a"
+  "version": "1.6.1",
+  "notes": "Belge Tarayıcı artık tarama uygulaması gibi: kağıdın kenarını kendisi bulur, köşeleri parmakla düzeltebilirsin (büyüteçli), eğik kağıdı dümdüz yapar. Beyaz kağıt filtresi zemini bembeyaz yapar, gölgeyi siler, yazıyı koyulaştırır. Ayrıca Orijinal / Gri / Siyah-beyaz, döndürme, fotoğraf çek, sayfa ekle ve sil.",
+  "apk": "apk/herbokolog-1.6.1.apk",
+  "size": 12432182,
+  "sha256": "4656d85723c143fbceb5c99ee56b866185f909e13e50c93f70dbecacd8433410"
 }
