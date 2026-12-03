@@ -1,7 +1,7 @@
 {
-  "version": "1.6.4",
-  "notes": "Spor hareketlerinin resimleri artık çizim: düz renkli bir çizim karakter, sehpa, dambıl, halter ve kablo gibi aletlerle hareketi canlı canlı yapıyor. 185 hareketin hepsinde var. (1.6.3 kurulmuyordu, bu sürüm o sorunu düzeltir.)",
-  "apk": "apk/herbokolog-1.6.4.apk",
-  "size": 12455410,
-  "sha256": "f2bb8e6cd9de54ac7ff2b65c4dc7f0b20a8b44446a0a9d82ae97785a51beda5a"
+  "version": "1.6.5",
+  "notes": "Hareket çizimlerindeki adam yenilendi: daha gerçekçi ve modern. Kaslı kollar ve bacaklar, belirgin dış çizgiler, ışık-gölge, beyaz tabanlı spor ayakkabı, yüzde göz ve kulak.",
+  "apk": "apk/herbokolog-1.6.5.apk",
+  "size": 12458254,
+  "sha256": "ac2dc93b6648558ddb116d7cc63723e61aa6d02c7f3919987876175cd5a82a42"
 }
