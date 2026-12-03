@@ -1,7 +1,7 @@
 {
-  "version": "1.3.1",
-  "notes": "Ana ekran sadeleşti: devam eden ve sıradaki antrenman artık yalnız Spor bölümünde (en üstte).",
-  "apk": "apk/herbokolog-1.3.1.apk",
-  "size": 2365047,
-  "sha256": "a993810361ca1425e14f46e6f934be9f0fa44882fa678e62417e74a297bbf377"
+  "version": "1.4.0",
+  "notes": "Yeni: Resimden Metin (Diğer menüsünde) - ekran görüntüsündeki mesajları ve yazıları okuyup tek dokunuşla kopyala, nota kaydet; galeriden, kameradan ya da Paylaş ile. Oruç: bitirdikten sonra da başlangıç ve bitiş saatini düzeltebilirsin.",
+  "apk": "apk/herbokolog-1.4.0.apk",
+  "size": 2946177,
+  "sha256": "cbc7df42a6817c1b297517c86ee479d585c2038956f1b530158bb28b167a82ec"
 }
