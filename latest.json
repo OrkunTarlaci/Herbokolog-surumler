@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
-  "notes": "Ana sayfaya Notlar ve Resimden Metin kartları eklendi; artık tüm bölümler ana sayfadan açılıyor.",
-  "apk": "apk/herbokolog-1.4.1.apk",
-  "size": 2946181,
-  "sha256": "30ac9f9f94345e4c48bb649bc22f44d1778307af7c8e4f001a9422a110fb0a74"
+  "version": "1.5.0",
+  "notes": "Resimden Metin artık Türkçe'yi doğru okuyor (ı, İ, ş, ğ); Türkçe sözlük ilk kullanımda bir kez iner. Spor: programdaki her hareketin yanında çalıştırdığı yeri gösteren vücut figürü ve kısa açıklama; detayda büyük 'Nereyi çalıştırır?' bölümü. Hareket araması farklı adları da bulur: pec fly, kelebek, barfiks, şınav; yazım hataları sorun değil.",
+  "apk": "apk/herbokolog-1.5.0.apk",
+  "size": 12311433,
+  "sha256": "bed741b029d109ae698391a8f03bc9618067a96bad23593a033f36e4fbc2eedd"
 }
