@@ -1,7 +1,7 @@
 {
-  "version": "1.6.3",
-  "notes": "Spor hareketlerinin resimleri artık çizim: düz renkli bir çizim karakter, sehpa, dambıl, halter ve kablo gibi aletlerle hareketi canlı canlı yapıyor. 185 hareketin hepsinde var; programda küçük, hareket sayfasında büyük. Uygulama da küçüldü.",
-  "apk": "apk/herbokolog-1.6.3.apk",
-  "size": 16365814,
-  "sha256": "85b5ed13f0904b5d9c55c4eb63a43aea60443d2aee026f8e4a37f43094f2b51e"
+  "version": "1.6.4",
+  "notes": "Spor hareketlerinin resimleri artık çizim: düz renkli bir çizim karakter, sehpa, dambıl, halter ve kablo gibi aletlerle hareketi canlı canlı yapıyor. 185 hareketin hepsinde var. (1.6.3 kurulmuyordu, bu sürüm o sorunu düzeltir.)",
+  "apk": "apk/herbokolog-1.6.4.apk",
+  "size": 12455410,
+  "sha256": "f2bb8e6cd9de54ac7ff2b65c4dc7f0b20a8b44446a0a9d82ae97785a51beda5a"
 }
