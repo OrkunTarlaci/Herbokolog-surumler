@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "notes": "Spor için rank sistemi (Demir'den Efsane'ye), kendi programların, spor takvimi, ana ekranda sıradaki antrenman, sola kaydırıp set silme, en az 2 dk dinlenme ve süre çarkı. NoFap başlangıç tarihi artık düzeltilebilir.",
-  "apk": "apk/herbokolog-1.2.0.apk",
+  "version": "1.2.1",
+  "notes": "Güncelleme bildirimi artık hemen geliyor: uygulama her açıldığında ve arka plandan dönüldüğünde yeni sürüme bakar, her gece de bir kez denetler. Ayrıca 1.2.0'ın bütün yenilikleri (spor rank sistemi, kendi programların, takvim, kaydırıp set silme, dinlenme çarkı, NoFap başlangıç düzeltme).",
+  "apk": "apk/herbokolog-1.2.1.apk",
   "size": 2241363,
-  "sha256": "cfafd9e7678ca3e76832d81a7bf4b2dd65e96000d83a274d2bc386f7cf7fef63"
+  "sha256": "d0485c5860022b7500b3ec044c71c5d62164f0afb84fbd767a4f0621dcbf7820"
 }
