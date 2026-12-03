@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
-  "notes": "Spor: dinlenme bitince sesli bildirim (uygulama açık ya da kapalı), seti bitirince kısa ses, ilk girişte boy/kilo/haftalık hedef soruları, 🔥 haftalık spor serisi, her setin kilosu ve tekrarı programa yazılabilir, 48 yeni salon hareketi (fly makinesi, kablo, Smith, leg press...). Senin Push/Pull/Legs/Full Body programın kilolarıyla birlikte hazır.",
-  "apk": "apk/herbokolog-1.3.0.apk",
+  "version": "1.3.1",
+  "notes": "Ana ekran sadeleşti: devam eden ve sıradaki antrenman artık yalnız Spor bölümünde (en üstte).",
+  "apk": "apk/herbokolog-1.3.1.apk",
   "size": 2365047,
-  "sha256": "389c04b0f8c87afd479a14cf9d3ea7bd7c2392c30c468bdd6c1cf730ec5d9e88"
+  "sha256": "a993810361ca1425e14f46e6f934be9f0fa44882fa678e62417e74a297bbf377"
 }
