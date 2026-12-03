@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "notes": "Yeni: Resimden Metin (Diğer menüsünde) - ekran görüntüsündeki mesajları ve yazıları okuyup tek dokunuşla kopyala, nota kaydet; galeriden, kameradan ya da Paylaş ile. Oruç: bitirdikten sonra da başlangıç ve bitiş saatini düzeltebilirsin.",
-  "apk": "apk/herbokolog-1.4.0.apk",
-  "size": 2946177,
-  "sha256": "cbc7df42a6817c1b297517c86ee479d585c2038956f1b530158bb28b167a82ec"
+  "version": "1.4.1",
+  "notes": "Ana sayfaya Notlar ve Resimden Metin kartları eklendi; artık tüm bölümler ana sayfadan açılıyor.",
+  "apk": "apk/herbokolog-1.4.1.apk",
+  "size": 2946181,
+  "sha256": "30ac9f9f94345e4c48bb649bc22f44d1778307af7c8e4f001a9422a110fb0a74"
 }
