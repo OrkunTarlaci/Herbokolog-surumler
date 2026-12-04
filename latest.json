@@ -1,7 +1,7 @@
 {
-  "version": "1.6.7",
-  "notes": "Fap widget'ı: adı artık sadece 'Fap', sayaç saniyeyi de büyük ve net gösteriyor (sa : dk : sn).",
-  "apk": "apk/herbokolog-1.6.7.apk",
-  "size": 12464594,
-  "sha256": "db474ad45731d795157ff06079323d28b24b3131f2bbf91588cdc1de3bf447b9"
+  "version": "1.6.8",
+  "notes": "Spor çizimleri daha gerçekçi: gerçek antrenman temposu (hızlı kaldır, tepede dur, yavaş indir), bükülünce şişen kaslar, gövdeye düşen gölgeler, zorlanınca nefes veren yüz, yere basan makineler ve bacak minderi.",
+  "apk": "apk/herbokolog-1.6.8.apk",
+  "size": 12464442,
+  "sha256": "05a900710e6598564c673a92493c799e0a07f9fc9b2ab442a11f66455bc11998"
 }
