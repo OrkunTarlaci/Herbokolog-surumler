@@ -1,7 +1,7 @@
 {
-  "version": "1.8.2",
-  "notes": "Cable Lateral Raise çizimi düzeltildi: artık tek kolla, el karşı kalçanın önünden başlayıp omuz hizasına kalkıyor, kablo yerdeki makaraya gidiyor.",
-  "apk": "apk/herbokolog-1.8.2.apk",
-  "size": 18027310,
-  "sha256": "5d04e764f01a4ef2e33be8cf253a45d9f737ddf1ed24ea318c1fd0b29522c9c1"
+  "version": "1.8.3",
+  "notes": "Yeni hareket çizimleri: Machine Row, Reverse Fly, Incline Dumbbell Curl ve Incline Hammer Curl artık daha ayrıntılı çizimlerle gösteriliyor.",
+  "apk": "apk/herbokolog-1.8.3.apk",
+  "size": 18064440,
+  "sha256": "915f432849280215adf34ed4f9b4cbd887552621f0a10ee0f5cd6a22832a24dd"
 }
