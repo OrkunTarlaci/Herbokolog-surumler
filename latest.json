@@ -1,7 +1,7 @@
 {
-  "version": "1.8.3",
-  "notes": "Yeni hareket çizimleri: Machine Row, Reverse Fly, Incline Dumbbell Curl ve Incline Hammer Curl artık daha ayrıntılı çizimlerle gösteriliyor.",
-  "apk": "apk/herbokolog-1.8.3.apk",
-  "size": 18064440,
-  "sha256": "915f432849280215adf34ed4f9b4cbd887552621f0a10ee0f5cd6a22832a24dd"
+  "version": "1.8.4",
+  "notes": "Onaylanan set artık tamamen yeşil görünüyor. Sonraki antrenman kartında başlık '1. Gün Push' gibi yazıyor, 'Gün 1 - Gün 1' tekrarı kalktı.",
+  "apk": "apk/herbokolog-1.8.4.apk",
+  "size": 18065432,
+  "sha256": "b5dada34aa5f3129e32375ab38b14b09bb55d8aad31a5b74adb58e238f65827b"
 }
