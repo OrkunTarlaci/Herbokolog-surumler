@@ -1,7 +1,7 @@
 {
-  "version": "1.7.2",
-  "notes": "Preacher curl önden: bar yatay, kollar minderde. Eller dambıl ve barın içinden tutuyor. Machine Fly üstten sarkan kollarla, Reverse Fly üst disklerle. Seated Calf Raise'de dik tutamaklar, Leg Extension duruşu ve ayak açısı, Shoulder Press tutamakları ellerle birlikte hareket ediyor.",
-  "apk": "apk/herbokolog-1.7.2.apk",
-  "size": 12485354,
-  "sha256": "c3675979b558ea19ae745532cdd47cb19dc867775bce4c4a9e4a1290bbd27deb"
+  "version": "1.8.0",
+  "notes": "Yeni hareket çizimleri: 119 hareket artık gerçekçi insan çizimleriyle, başlangıç ve bitiş duruşu sırayla gösteriliyor (koyu temaya uygun renkler). Şınav dirsekleri ve barların yuvarlak ağırlıkları düzeltildi. Çizimler: Everkinetic, CC BY-SA 4.0.",
+  "apk": "apk/herbokolog-1.8.0.apk",
+  "size": 17256344,
+  "sha256": "cfde126b304a9919a3722a10238ca07ef8e1822f05140e565d8af79c80fda19c"
 }
