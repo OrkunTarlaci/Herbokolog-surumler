@@ -1,7 +1,7 @@
 {
-  "version": "1.6.6",
-  "notes": "Spor hareket çizimleri ultra yenilendi: daha gerçekçi gölgeli adam, hareketin yolunu gösteren sarı oklar, çalışan kası gösteren kırmızı parlama.",
-  "apk": "apk/herbokolog-1.6.6.apk",
-  "size": 12464442,
-  "sha256": "7a6543755d6434ac1c69b2cc424e77b056332e24b72853307ccc842c4a466799"
+  "version": "1.6.7",
+  "notes": "Fap widget'ı: adı artık sadece 'Fap', sayaç saniyeyi de büyük ve net gösteriyor (sa : dk : sn).",
+  "apk": "apk/herbokolog-1.6.7.apk",
+  "size": 12464594,
+  "sha256": "db474ad45731d795157ff06079323d28b24b3131f2bbf91588cdc1de3bf447b9"
 }
