@@ -1,7 +1,7 @@
 {
-  "version": "1.8.4",
-  "notes": "Onaylanan set artık tamamen yeşil görünüyor. Sonraki antrenman kartında başlık '1. Gün Push' gibi yazıyor, 'Gün 1 - Gün 1' tekrarı kalktı.",
-  "apk": "apk/herbokolog-1.8.4.apk",
-  "size": 18065432,
-  "sha256": "b5dada34aa5f3129e32375ab38b14b09bb55d8aad31a5b74adb58e238f65827b"
+  "version": "1.8.5",
+  "notes": "Spor ekranı sadeleşti: 4 sekme, numaralı hareketler, 'Nasıl kullanılır?' kartı. Antrenman adlarından 'Gün 1 -' kalktı. Ana sayfadaki NoFap kutusunda süre saniye saniye işliyor.",
+  "apk": "apk/herbokolog-1.8.5.apk",
+  "size": 18068756,
+  "sha256": "c7148f1fc33424609e31641c186fc8ae2637246492038c4f6d7c2b2f1f839295"
 }
