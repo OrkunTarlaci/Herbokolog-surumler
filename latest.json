@@ -1,7 +1,7 @@
 {
-  "version": "1.6.8",
-  "notes": "Spor çizimleri daha gerçekçi: gerçek antrenman temposu (hızlı kaldır, tepede dur, yavaş indir), bükülünce şişen kaslar, gövdeye düşen gölgeler, zorlanınca nefes veren yüz, yere basan makineler ve bacak minderi.",
-  "apk": "apk/herbokolog-1.6.8.apk",
-  "size": 12464442,
-  "sha256": "05a900710e6598564c673a92493c799e0a07f9fc9b2ab442a11f66455bc11998"
+  "version": "1.6.9",
+  "notes": "Yeni düz çizim tarzı; makineler gerçek makine gibi (ağırlık bloğu kalkıyor); Machine Fly ve Lat Pulldown yeniden yapıldı (pulldown'da adam sırtı dönük); kablolu yana açışta tek kol çalışıyor; menüde kutuyu sola çekince Diğer'e, Diğer'de sola çekince ana menüye taşınır.",
+  "apk": "apk/herbokolog-1.6.9.apk",
+  "size": 12482682,
+  "sha256": "63b3368967282a1ef52c35356f1c9a8d28c31519562ff48dcc5b3e3e89cb1397"
 }
