@@ -1,7 +1,7 @@
 {
-  "version": "1.8.5",
-  "notes": "Spor ekranı sadeleşti: 4 sekme, numaralı hareketler, 'Nasıl kullanılır?' kartı. Antrenman adlarından 'Gün 1 -' kalktı. Ana sayfadaki NoFap kutusunda süre saniye saniye işliyor.",
-  "apk": "apk/herbokolog-1.8.5.apk",
-  "size": 18068756,
-  "sha256": "c7148f1fc33424609e31641c186fc8ae2637246492038c4f6d7c2b2f1f839295"
+  "version": "1.8.6",
+  "notes": "Fap widget'ı yenilendi: saniyeli saat her boyda görünüyor, 'X. güne kaldı' yazısı kalktı, tek satıra küçültülebiliyor. Spor ekranı sadeleşti (4 sekme, numaralı hareketler).",
+  "apk": "apk/herbokolog-1.8.6.apk",
+  "size": 18069204,
+  "sha256": "acd3b95dff04d2cf7aed4859746852dbd1cd20d9a5d74ef78a0099600d413e37"
 }
