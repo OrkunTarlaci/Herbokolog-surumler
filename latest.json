@@ -1,7 +1,7 @@
 {
-  "version": "1.6.9",
-  "notes": "Yeni düz çizim tarzı; makineler gerçek makine gibi (ağırlık bloğu kalkıyor); Machine Fly ve Lat Pulldown yeniden yapıldı (pulldown'da adam sırtı dönük); kablolu yana açışta tek kol çalışıyor; menüde kutuyu sola çekince Diğer'e, Diğer'de sola çekince ana menüye taşınır.",
-  "apk": "apk/herbokolog-1.6.9.apk",
-  "size": 12482682,
-  "sha256": "63b3368967282a1ef52c35356f1c9a8d28c31519562ff48dcc5b3e3e89cb1397"
+  "version": "1.7.0",
+  "notes": "Hip Abduction: kollar artık vücudun yanında, eller oturağın yanındaki tutamakları tutuyor.",
+  "apk": "apk/herbokolog-1.7.0.apk",
+  "size": 12482774,
+  "sha256": "588f0b1af5b1f9dc20db299a535a1287506fab5d722226e43667f24b635dd265"
 }
