@@ -1,7 +1,7 @@
 {
-  "version": "1.8.1",
-  "notes": "Daha fazla hareket çizimi: 28 hareket daha gerçekçi çizime geçti (Plank, Kettlebell Swing, Face Pull, Hip Thrust, Russian Twist, V-Up, Hanging Leg Raise ve diğerleri). Cable Lateral Raise artık kablolu çizimle gösteriliyor.",
-  "apk": "apk/herbokolog-1.8.1.apk",
-  "size": 18030450,
-  "sha256": "cf6c6cee827a3fc8a787b3b5e30d594e7de28f9cbe4740fceaae47960a152d40"
+  "version": "1.8.2",
+  "notes": "Cable Lateral Raise çizimi düzeltildi: artık tek kolla, el karşı kalçanın önünden başlayıp omuz hizasına kalkıyor, kablo yerdeki makaraya gidiyor.",
+  "apk": "apk/herbokolog-1.8.2.apk",
+  "size": 18027310,
+  "sha256": "5d04e764f01a4ef2e33be8cf253a45d9f737ddf1ed24ea318c1fd0b29522c9c1"
 }
