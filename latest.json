@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "notes": "Hip Abduction: kollar artık vücudun yanında, eller oturağın yanındaki tutamakları tutuyor.",
-  "apk": "apk/herbokolog-1.7.0.apk",
-  "size": 12482774,
-  "sha256": "588f0b1af5b1f9dc20db299a535a1287506fab5d722226e43667f24b635dd265"
+  "version": "1.7.1",
+  "notes": "Hack Squat: sırt raylara paralel, plaka kızakla kayıyor, eğik ayak platformu. Omuz ve göğüs makineleri yeniden çizildi. Seated Calf Raise gerçek makine oldu. Hip Abduction'da ayaklar dışa dönüyor. Dumbbell Curl ile Hammer Curl tutuşu artık farklı.",
+  "apk": "apk/herbokolog-1.7.1.apk",
+  "size": 12483778,
+  "sha256": "38b02c9e9b07feec3e3ec1db073ad1044d2bad7db1132611f9bfaf6b9c90eea7"
 }
