@@ -1,7 +1,7 @@
 {
-  "version": "1.9.0",
-  "notes": "Yeni: Berber & Kişisel Bakım. Pazartesi ve Perşembe ziyaretlerini takip eder, bir gün önce 21.00'de alarm sesiyle randevu almanı hatırlatır, tek dokunuşla randevu sayfasını açar. Ayın son ziyareti saç + sakal. Tıraş geçmişi ve ayarlar içinde.",
-  "apk": "apk/herbokolog-1.9.0.apk",
-  "size": 18313677,
-  "sha256": "f50820b479903ca2be81c9d4cad01f7c089bbc1f6cd61a4efaa331d4de5248c1"
+  "version": "1.10.0",
+  "notes": "Parmak izi kilidi geldi: uygulama yalnız parmak iziyle açılır.\nBerber: tarihe dokun, saati gir, Planlandı yazsın. Ay kendiliğinden yenilenir.\nSpor çok daha kolay: Boş antrenman başlat ana ekranda. Her set kilo × tekrara göre puan verir, rank hiç düşmez.\nHaftalık plan sadeleşti ve saatinde berber hatırlatıcısının sesiyle çalar.\nBölümleri ana ekrana uygulama simgesi gibi ekle, günlük rapor widget'ını koy.\n502 yeni yiyecek, içecek ve abur cubur. Orucu bitirirken saati seç. Resimden Metin ve Belge Tarayıcı artık Tarayıcı'da.",
+  "apk": "apk/herbokolog-1.10.0.apk",
+  "size": 18367453,
+  "sha256": "df774a84874b6c239b54a142ee52b97fbd511580dbf68e4757c033eeb95c657d"
 }
