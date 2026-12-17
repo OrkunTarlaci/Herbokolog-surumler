@@ -1,7 +1,7 @@
 {
-  "version": "1.10.0",
-  "notes": "Parmak izi kilidi geldi: uygulama yalnız parmak iziyle açılır.\nBerber: tarihe dokun, saati gir, Planlandı yazsın. Ay kendiliğinden yenilenir.\nSpor çok daha kolay: Boş antrenman başlat ana ekranda. Her set kilo × tekrara göre puan verir, rank hiç düşmez.\nHaftalık plan sadeleşti ve saatinde berber hatırlatıcısının sesiyle çalar.\nBölümleri ana ekrana uygulama simgesi gibi ekle, günlük rapor widget'ını koy.\n502 yeni yiyecek, içecek ve abur cubur. Orucu bitirirken saati seç. Resimden Metin ve Belge Tarayıcı artık Tarayıcı'da.",
-  "apk": "apk/herbokolog-1.10.0.apk",
-  "size": 18367453,
-  "sha256": "df774a84874b6c239b54a142ee52b97fbd511580dbf68e4757c033eeb95c657d"
+  "version": "1.10.1",
+  "notes": "Berber artık 5 günde bir: son tıraş 17 Aralık olarak kaydedildi, sonraki 22 Aralık.\nPazara denk gelen tıraş pazartesiye kayar. Geç tıraş olursan sonraki günler de kayar.\nSıklığı Berber ayarlarından değiştirebilirsin.",
+  "apk": "apk/herbokolog-1.10.1.apk",
+  "size": 18372041,
+  "sha256": "c56b2e4a93f1f78020e80b745c3d731d2195c615fdb1ac7c98b84fd18cf3ef81"
 }
