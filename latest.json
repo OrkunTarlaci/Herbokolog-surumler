@@ -1,7 +1,7 @@
 {
-  "version": "1.10.1",
-  "notes": "Berber artık 5 günde bir: son tıraş 17 Aralık olarak kaydedildi, sonraki 22 Aralık.\nPazara denk gelen tıraş pazartesiye kayar. Geç tıraş olursan sonraki günler de kayar.\nSıklığı Berber ayarlarından değiştirebilirsin.",
-  "apk": "apk/herbokolog-1.10.1.apk",
-  "size": 18372041,
-  "sha256": "c56b2e4a93f1f78020e80b745c3d731d2195c615fdb1ac7c98b84fd18cf3ef81"
+  "version": "1.11.0",
+  "notes": "Yeni: Claude Bağlantısı (Diğer menüsünde). Spor Protokolü'ndeki Claude'un yazdığı kodu tek dokunuşla programa, antrenmana, yemeğe, kiloya aktar; durumunu Claude'a gönder.",
+  "apk": "apk/herbokolog-1.11.0.apk",
+  "size": 18408729,
+  "sha256": "484092c3c1187858449f92bf24a62c6d3912b3ecdee5e8db209de304659a1b39"
 }
