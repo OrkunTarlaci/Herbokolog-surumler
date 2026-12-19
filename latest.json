@@ -1,7 +1,7 @@
 {
-  "version": "1.12.0",
-  "notes": "Yeni: Claude ile tam otomatik bağlantı. Spor Hocası Protokolü sohbetinde söylediklerin (antrenman, yemek, kilo, program) Herbokolog'a kendiliğinden yazılır. Kurulum: Diğer → Claude Bağlantısı.",
-  "apk": "apk/herbokolog-1.12.0.apk",
-  "size": 18499997,
-  "sha256": "cdc6231778f30d1e61536122908e4be4afcc8529c682160c039cf6380174e7b1"
+  "version": "1.13.0",
+  "notes": "Yeni: Uyku takibi. Yatarken 'Yatıyorum', kalkınca 'Uyandım'; son 7 gün grafiği, ortalama yatış/kalkış, uyku borcu. Ana ekrana uyku widget'ı. Claude sohbette söylediğin uykuyu da kaydeder. Parmak izi bir kez okutulunca 5 dakika tekrar sormaz.",
+  "apk": "apk/herbokolog-1.13.0.apk",
+  "size": 18533518,
+  "sha256": "2411e9ada18935732bbb01c84c9cf36e1de41ad778c2498c34c7ec40efd3ea44"
 }
