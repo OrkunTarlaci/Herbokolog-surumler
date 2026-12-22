@@ -1,7 +1,7 @@
 {
-  "version": "1.13.1",
-  "notes": "Gizlilik: NoFap ana sayfada sayı göstermez; NoFap ekranına her girişte parmak izi istenir. Widget aynı kalır.",
-  "apk": "apk/herbokolog-1.13.1.apk",
-  "size": 18536146,
-  "sha256": "9f82dc4110f02f2b1801f17cef0675b47d12940df2e9d26edb1339c2fb4a45dc"
+  "version": "1.14.0",
+  "notes": "Antrenmanı bitirince özet açılır: her hareketin rankı sırayla dolar, rank atladıysan orada görürsün. Geçmişte güne dokun: kaç kg, hangi hareket, hangi set. Aynı gün iki antrenman varsa kaydırarak geç. Pil ve hız iyileştirildi.",
+  "apk": "apk/herbokolog-1.14.0.apk",
+  "size": 18579146,
+  "sha256": "ec4428bb0078e9bb48d54c704464725294738a7f092450364e3bed07d9cfc0cc"
 }
