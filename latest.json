@@ -1,7 +1,7 @@
 {
-  "version": "1.14.0",
-  "notes": "Antrenmanı bitirince özet açılır: her hareketin rankı sırayla dolar, rank atladıysan orada görürsün. Geçmişte güne dokun: kaç kg, hangi hareket, hangi set. Aynı gün iki antrenman varsa kaydırarak geç. Pil ve hız iyileştirildi.",
-  "apk": "apk/herbokolog-1.14.0.apk",
-  "size": 18579146,
-  "sha256": "ec4428bb0078e9bb48d54c704464725294738a7f092450364e3bed07d9cfc0cc"
+  "version": "1.15.0",
+  "notes": "Berber gelemezse tarihi değiştir, nedenini yaz (Berber hasta oldu gibi). Sonraki bütün tarihler yeni günden 5'er gün kendiliğinden dizilir, hatırlatma da ona göre gelir. Yanlış olursa eski tarihe dönebilirsin.",
+  "apk": "apk/herbokolog-1.15.0.apk",
+  "size": 18591998,
+  "sha256": "1bcb7130d8d1fc692f000c43a66136b4bbee97eb0aa2f59cf9672f6f48b7337b"
 }
