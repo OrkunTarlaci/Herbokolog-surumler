@@ -1,7 +1,7 @@
 {
-  "version": "1.16.0",
-  "notes": "Canlı simgeler: Oruç, Uyku, Plan, Su ve diğerleri ana ekranda uygulama gibi durur, altındaki değer canlı değişir. Ana Ekrana Ekle ekranı yenilendi. Main Launcher'da yan panele de eklenebilir (launcher 0.1.4 gerekir).",
-  "apk": "apk/herbokolog-1.16.0.apk",
-  "size": 18624360,
-  "sha256": "ce3df8121050d0c256c0652108608fe9e273035bfdea96351c2bdc086c383321"
+  "version": "1.16.2",
+  "notes": "Uygulama her girişte parmak izi ister: çıkınca, ekran kapanınca ve kameradan dönünce hemen kilitlenir. NoFap bölümü her girişte ayrıca kendi parmak izini sorar.",
+  "apk": "apk/herbokolog-1.16.2.apk",
+  "size": 18621400,
+  "sha256": "e456a340e5ecece86c4318a5dd61080f60bee01f51c40413f97008779f115cc7"
 }
