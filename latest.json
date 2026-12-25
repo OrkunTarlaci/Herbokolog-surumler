@@ -1,7 +1,7 @@
 {
-  "version": "1.15.0",
-  "notes": "Berber gelemezse tarihi değiştir, nedenini yaz (Berber hasta oldu gibi). Sonraki bütün tarihler yeni günden 5'er gün kendiliğinden dizilir, hatırlatma da ona göre gelir. Yanlış olursa eski tarihe dönebilirsin.",
-  "apk": "apk/herbokolog-1.15.0.apk",
-  "size": 18591998,
-  "sha256": "1bcb7130d8d1fc692f000c43a66136b4bbee97eb0aa2f59cf9672f6f48b7337b"
+  "version": "1.16.0",
+  "notes": "Canlı simgeler: Oruç, Uyku, Plan, Su ve diğerleri ana ekranda uygulama gibi durur, altındaki değer canlı değişir. Ana Ekrana Ekle ekranı yenilendi. Main Launcher'da yan panele de eklenebilir (launcher 0.1.4 gerekir).",
+  "apk": "apk/herbokolog-1.16.0.apk",
+  "size": 18624360,
+  "sha256": "ce3df8121050d0c256c0652108608fe9e273035bfdea96351c2bdc086c383321"
 }
